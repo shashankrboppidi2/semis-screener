@@ -1,9 +1,9 @@
 {
- "finished_utc": "2026-11-25T20:53Z",
+ "finished_utc": "2026-11-29T19:43Z",
  "steps": {
   "tier1_frames": {
    "rc": 0,
-   "secs": 516
+   "secs": 542
   },
   "tier1_panel": {
    "rc": 0,
@@ -11,15 +11,15 @@
   },
   "tier1_sic": {
    "rc": 0,
-   "secs": 145
+   "secs": 207
   },
   "rpo_pull": {
    "rc": 0,
-   "secs": 13
+   "secs": 17
   },
   "tier1_screen": {
    "rc": 0,
-   "secs": 1
+   "secs": 2
   },
   "build_tier1_workbook": {
    "rc": 0,
@@ -27,11 +27,11 @@
   },
   "br_releases": {
    "rc": 0,
-   "secs": 610
+   "secs": 838
   },
   "br_extract": {
    "rc": 0,
-   "secs": 57
+   "secs": 47
   },
   "br_postpass": {
    "rc": 0,
@@ -47,7 +47,7 @@
   },
   "xbrl_ADI": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_ALAB": {
    "rc": 0,
@@ -55,7 +55,7 @@
   },
   "xbrl_AMAT": {
    "rc": 0,
-   "secs": 4
+   "secs": 5
   },
   "xbrl_AMD": {
    "rc": 0,
@@ -111,7 +111,7 @@
   },
   "xbrl_MPWR": {
    "rc": 0,
-   "secs": 2
+   "secs": 3
   },
   "xbrl_MRVL": {
    "rc": 0,
@@ -119,7 +119,7 @@
   },
   "xbrl_MTSI": {
    "rc": 0,
-   "secs": 2
+   "secs": 3
   },
   "xbrl_MU": {
    "rc": 0,
@@ -127,7 +127,7 @@
   },
   "xbrl_NVDA": {
    "rc": 0,
-   "secs": 3
+   "secs": 4
   },
   "xbrl_NVMI": {
    "rc": 0,
@@ -151,7 +151,7 @@
   },
   "xbrl_SKHY": {
    "rc": 0,
-   "secs": 0
+   "secs": 1
   },
   "xbrl_SNPS": {
    "rc": 0,
@@ -167,15 +167,15 @@
   },
   "xbrl_TER": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_TSEM": {
    "rc": 0,
-   "secs": 1
+   "secs": 2
   },
   "xbrl_TSM": {
    "rc": 0,
-   "secs": 1
+   "secs": 2
   },
   "xbrl_TXN": {
    "rc": 0,
