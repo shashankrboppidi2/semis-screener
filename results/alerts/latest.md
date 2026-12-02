@@ -1,20 +1,24 @@
-# Plan alerts, Monday 2026-11-30
+# Plan alerts, Wednesday 2026-12-02
 
-## Today: no action
+## Today: 1 action(s)
 
-Nothing to trade.
+1. QQQ sleeve: buy 1 stock(s) (COHR)
 
 ## Hedge
 
 The hedge instructions are in the e-mail only (this file and the run log are public).
 
-## QQQ sleeve: 0 new alert(s), 21 name(s) now >= 30% behind QQQ
+## QQQ sleeve: 1 new alert(s), 23 name(s) now >= 30% behind QQQ
 
-Already alerted, still behind (no action): INTU -62%, ARM -56%, INTC -53%, ORCL -52%, WDC -52%, NOW -51%, LRCX -49%, AMAT -49%, MRVL -49%, APP -48%, NFLX -47%, KLAC -46%, VRT -46%, STX -42%, ADBE -42%, DELL -39%, INFY -39%, MU -38%, DDOG -35%, CRM -32%, HPE -31%
+| buy | name | behind QQQ | market cap | amount | price |
+|---|---|---|---|---|---|
+| COHR | COHERENT CORP. | -32% | $51B | 2% of sleeve | 261.28 |
+
+Already alerted, still behind (no action): INTU -62%, ARM -56%, ORCL -54%, NOW -52%, INTC -52%, WDC -50%, NFLX -49%, AMAT -49%, LRCX -49%, APP -47%, MRVL -46%, KLAC -45%, ADBE -44%, VRT -43%, LITE -41%, INFY -41%, STX -40%, DELL -35%, MU -35%, CRM -33%, DDOG -31%, NVDA -31%
 
 ## SMH sleeve: 0 new alert(s), 12 name(s) now >= 30% behind SMH
 
-Already alerted, still behind (no action): ARM -43%, INTC -41%, TER -38%, AVGO -37%, MRVL -36%, NVDA -35%, ALAB -34%, LRCX -33%, AMAT -33%, MCHP -31%, UMC -31%, SNPS -30%
+Already alerted, still behind (no action): ARM -43%, INTC -41%, ALAB -40%, TER -37%, NVDA -36%, MRVL -33%, AMAT -33%, LRCX -33%, AVGO -32%, MCHP -32%, SNPS -32%, UMC -31%
 
 ---
 Rules: alerts are 2% of the sleeve, max 10% per name, 40% in names per sleeve; re-alert after 63 trading days; orders under $500 skipped; laggards bought on margin and repaid monthly; loan limit 50% of holdings. Caps use SEC share counts refreshed quarterly. Not investment advice.
