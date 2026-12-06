@@ -4,7 +4,6 @@ BA,THE BOEING COMPANY,Aircraft,2026Q3,2.419e+04,7.454e+05,30.82,2.247,2.147,2.11
 FLNC,"Fluence Energy, Inc.","Miscellaneous Electrical Machinery, Equipment & Supplies",2026Q2,649.8,6400,9.848,2.231,1.622,1.212,1.019,0.3061,0.1633,0.07853,800
 BKR,Baker Hughes Company,Oil & Gas Field Machinery & Equipment,2026Q3,8025,4.64e+04,5.782,1.785,1.372,1.235,0.5501,0.3144,0.135,0.1448,6300
 HP,"HELMERICH & PAYNE, INC.",Drilling Oil & Gas Wells,2026Q2,1035,6100,5.895,1.676,1.44,1.182,0.4939,0.1296,0.1478,-0.005829,700
-NCNO,"nCino, Inc.",Services-Prepackaged Software,2026Q2,161,1400,8.696,1.621,1.322,1.223,0.3984,0.1667,0.08333,0.08189,100
 RDW,Redwire Corporation,Guided Missiles & Space Vehicles & Parts,2026Q3,109,501.7,4.601,1.609,1.559,1.542,0.06719,0.9062,0.1133,0.05417,66.4
 CACI,CACI International Inc,Services-Computer Integrated Systems Design,2026Q3,2475,1.43e+04,5.779,1.606,1.074,1.017,0.5889,0.0916,0.03375,0.08173,1500
 DCO,DUCOMMUN INCORPORATED,"Aircraft Parts & Auxiliary Equipment, NEC",2026Q3,227,1286,5.666,1.561,1.283,1.19,0.3709,0.2473,-0.03185,0.05877,127.3
@@ -22,7 +21,6 @@ MEDP,"Medpace Holdings, Inc.",Services-Commercial Physical & Biological Research
 EQIX,"EQUINIX, INC.",Real Estate Investment Trusts,2026Q3,2571,1.59e+04,6.184,1.35,1.318,1.307,0.04267,0.252,0.02246,0.1101,900
 ICLR,ICON plc,Services-Commercial Physical & Biological Research,2026Q3,2025,1.64e+04,8.1,1.346,1.29,1.271,0.07424,0.1714,0.08115,-0.02862,700
 ARRY,"ARRAY TECHNOLOGIES, INC.",Semiconductors & Related Devices,2026Q3,330.2,522.2,1.581,1.329,1.145,1.084,0.245,0.3035,0.6617,-0.1608,108.5
-BOX,"Box, Inc.",Services-Prepackaged Software,2026Q2,321.1,1700,5.294,1.311,1.16,1.109,0.2024,0.1333,0.06667,0.09234,100
 EVLV,"Evolv Technologies Holdings, Inc.","Computer Peripheral Equipment, NEC",2026Q3,47.34,325.8,6.881,1.279,1.144,1.1,0.1791,0.09124,-0.04365,0.1049,13.19
 BAH,Booz Allen Hamilton Holding Corporation,Services-Management Consulting Services,2026Q3,2778,1.18e+04,4.248,1.252,0.928,1.017,0.2349,-0.02479,-0.07196,-0.03875,700
 APOG,"APOGEE ENTERPRISES, INC.","Glass Products, Made of  Purchased Glass",2026Q3,391.1,835.3,2.135,1.251,1.086,1.091,0.1595,-0.1027,0.01498,0.09196,98.09

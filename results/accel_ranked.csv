@@ -160,8 +160,8 @@ AMD,segment,Data Center,2026Q3,8546,0.9687,-0.1048,0,,0.5885,0.6389,-0.1048,Fals
 MTSI,geography,Other Countries,2026Q2,47.06,0.01692,-0.1067,0,,0.2805,0.1375,-0.1067,False
 ARM,balance,Contract liabilities (current),2026Q3,195,-0.3412,-0.1134,0,,-0.4109,0.03569,-0.1134,False
 NVDA,segment,Graphics,2026Q3,7922,0.4638,-0.1157,0,,0.2991,0.08233,-0.1157,False
-CRDO,segment,Reportable,2026Q4,540.2,1.015,-0.1319,0,,0.3272,1,-0.1319,False
 CRDO,company,TOTAL COMPANY,2026Q4,540.2,1.015,-0.1319,0,,0.3272,1,-0.1319,False
+CRDO,segment,Reportable,2026Q4,540.2,1.015,-0.1319,0,,0.3272,1,-0.1319,False
 NVDA,product,Hyperscale,2026Q3,4.871e+04,1.015,-0.1363,0,,,0.5062,-0.1363,True
 AMD,segment,Client and Gaming,2026Q3,3722,-0.08053,-0.1413,0,,-0.05533,0.2782,-0.1413,False
 AVGO,balance,RPO (remaining performance obligation),2026Q3,1.792e+05,5.516,-0.1476,0,,4.381,2.011,-0.1476,False

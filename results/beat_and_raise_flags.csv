@@ -41,13 +41,13 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 1853145,2026Q2,5,1,False,1,1,0.0001118,next-quarter guide implies faster y/y than reported,dollar guide,EVCM
 1805385,2026Q1,1,0,False,1,0,0.2033,next-quarter guide implies faster y/y than reported,dollar guide,EVLV
 2052568,2026Q2,2,0,False,1,0,0.1741,next-quarter guide implies faster y/y than reported,dollar guide,LGN
-1777393,2026Q2,5,0,False,1,0,0.1607,next-quarter guide implies faster y/y than reported,dollar guide,CHPT
+1777393,2026Q3,6,0,False,1,0,0.1499,next-quarter guide implies faster y/y than reported,dollar guide,CHPT
 1002047,2026Q3,2,0,False,1,0,0.1358,next-quarter guide implies faster y/y than reported,dollar guide,NTAP
 50863,2026Q2,5,0,False,1,0,0.1278,next-quarter guide implies faster y/y than reported,dollar guide,INTC
 1776909,2025Q3,1,0,False,1,0,0.1127,next-quarter guide implies faster y/y than reported,dollar guide,CURI
 1361658,2026Q2,1,0,False,1,0,0.1061,next-quarter guide implies faster y/y than reported,dollar guide,TNL
-1569345,2026Q2,5,0,False,1,0,0.1018,next-quarter guide implies faster y/y than reported,dollar guide,CXM
-1640147,2026Q2,1,0,False,1,0,0.09314,next-quarter guide implies faster y/y than reported,dollar guide,SNOW
+1569345,2026Q3,6,0,False,1,0,0.09692,next-quarter guide implies faster y/y than reported,dollar guide,CXM
+1640147,2026Q3,2,0,False,1,0,0.09281,next-quarter guide implies faster y/y than reported,dollar guide,SNOW
 1591698,2025Q4,1,0,False,1,0,0.09222,next-quarter guide implies faster y/y than reported,dollar guide,PCTY
 1645590,2026Q1,1,0,False,1,0,0.08959,next-quarter guide implies faster y/y than reported,dollar guide,HPE
 927003,2026Q3,6,0,False,1,0,0.08813,next-quarter guide implies faster y/y than reported,dollar guide,AEIS
@@ -108,6 +108,8 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 1806837,2026Q3,4,0,False,1,0,0.02536,next-quarter guide implies faster y/y than reported,dollar guide,VERX
 896493,2026Q1,1,0,False,1,0,0.02509,next-quarter guide implies faster y/y than reported,dollar guide,GPUS
 917273,2026Q3,1,0,False,1,0,0.02483,next-quarter guide implies faster y/y than reported,dollar guide,RMBS
+1568100,2026Q3,1,0,False,1,0,0.0245,next-quarter guide implies faster y/y than reported,dollar guide,PD
+1327688,2026Q3,6,0,False,1,0,0.02402,next-quarter guide implies faster y/y than reported,dollar guide,OOMA
 1410384,2026Q3,3,0,False,1,0,0.0239,next-quarter guide implies faster y/y than reported,dollar guide,QTWO
 849399,2026Q3,2,0,False,1,0,0.02355,next-quarter guide implies faster y/y than reported,dollar guide,GEN
 1713683,2025Q4,1,0,False,1,0,0.02353,next-quarter guide implies faster y/y than reported,dollar guide,ZS
@@ -125,7 +127,6 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 858877,2025Q4,1,0,False,1,0,0.01649,next-quarter guide implies faster y/y than reported,dollar guide,CSCO
 1494259,2026Q2,3,0,False,1,0,0.01608,next-quarter guide implies faster y/y than reported,dollar guide,CARG
 1404655,2026Q2,5,0,False,1,0,0.01587,next-quarter guide implies faster y/y than reported,dollar guide,HUBS
-1327688,2026Q2,5,0,False,1,0,0.01559,next-quarter guide implies faster y/y than reported,dollar guide,OOMA
 10456,2025Q3,2,0,False,1,0,0.01487,next-quarter guide implies faster y/y than reported,growth guide converted to dollars,BAX
 1108524,2026Q3,6,0,False,1,0,0.01483,next-quarter guide implies faster y/y than reported,dollar guide,CRM
 930420,2026Q3,6,0,False,1,0,0.01347,next-quarter guide implies faster y/y than reported,dollar guide,KFRC
@@ -151,7 +152,6 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 1609711,2026Q2,5,0,False,1,0,0.002317,next-quarter guide implies faster y/y than reported,dollar guide,GDDY
 864749,2026Q3,6,0,False,1,0,0.001346,full-year guide raised vs prior full-year guide,dollar guide,TRMB
 1077183,2026Q3,3,0,False,1,0,0.001215,next-quarter guide implies faster y/y than reported,dollar guide,NEO
-1280263,2026Q2,5,0,False,1,0,0.001157,next-quarter guide implies faster y/y than reported,dollar guide,AMBA
 1997859,2026Q3,6,0,False,0,1,-0.0006198,next-quarter guide implies faster y/y than reported,dollar guide,WBTN
 1936224,2026Q3,5,0,False,0,1,-0.001205,next-quarter guide implies faster y/y than reported,dollar guide,SRFM
 1703056,2025Q3,2,0,False,0,0,-0.001574,next-quarter guide implies faster y/y than reported,dollar guide,ADT
@@ -165,6 +165,7 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 2021728,2026Q3,1,0,False,0,1,-0.01949,full-year guide raised vs prior full-year guide,dollar guide,CBRS
 880807,2025Q3,1,0,False,0,0,-0.02427,next-quarter guide implies faster y/y than reported,dollar guide,AMSC
 810136,2026Q1,1,0,False,0,1,-0.02806,next-quarter guide implies faster y/y than reported,dollar guide,PLAB
+1280263,2026Q3,6,0,False,0,0,-0.03582,next-quarter guide implies faster y/y than reported,dollar guide,AMBA
 1463101,2026Q3,4,0,False,0,0,-0.03827,next-quarter guide implies faster y/y than reported,dollar guide,ENPH
 1123360,2025Q3,1,0,False,0,1,-0.04177,next-quarter guide implies faster y/y than reported,growth guide converted to dollars,GPN
 1370946,2026Q3,3,0,False,0,1,-0.04269,next-quarter guide implies faster y/y than reported,dollar guide,OC
