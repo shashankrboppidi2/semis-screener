@@ -1,20 +1,24 @@
-# Plan alerts, Tuesday 2026-12-08
+# Plan alerts, Wednesday 2026-12-09
 
-## Today: no action
+## Today: 1 action(s)
 
-Nothing to trade.
+1. QQQ sleeve: buy 1 stock(s) (RBLX)
 
 ## Hedge
 
 The hedge instructions are in the e-mail only (this file and the run log are public).
 
-## QQQ sleeve: 0 new alert(s), 22 name(s) now >= 30% behind QQQ
+## QQQ sleeve: 1 new alert(s), 24 name(s) now >= 30% behind QQQ
 
-Already alerted, still behind (no action): SNDK -66%, ARM -60%, INTU -60%, ORCL -58%, INTC -55%, WDC -54%, NOW -53%, LRCX -50%, AMAT -50%, VRT -47%, KLAC -47%, MRVL -47%, STX -47%, NFLX -46%, APP -44%, ADBE -43%, MU -40%, NVDA -39%, DELL -36%, INFY -35%, CRM -34%, TSLA -30%
+| buy | name | behind QQQ | market cap | amount | price |
+|---|---|---|---|---|---|
+| RBLX | Roblox Corp | -33% | $50B | 2% of sleeve | 70.04 |
 
-## SMH sleeve: 0 new alert(s), 10 name(s) now >= 30% behind SMH
+Already alerted, still behind (no action): SNDK -65%, INTU -60%, ARM -59%, ORCL -57%, NOW -55%, INTC -54%, WDC -52%, LRCX -50%, AMAT -49%, ADBE -46%, KLAC -46%, VRT -46%, NFLX -46%, MRVL -45%, STX -44%, APP -44%, LITE -40%, NVDA -38%, CRM -38%, INFY -36%, DELL -34%, TSLA -34%, MU -33%
 
-Already alerted, still behind (no action): ARM -46%, ALAB -42%, INTC -42%, NVDA -41%, TER -38%, AVGO -33%, LRCX -32%, AMAT -32%, MRVL -31%, MCHP -31%
+## SMH sleeve: 0 new alert(s), 9 name(s) now >= 30% behind SMH
+
+Already alerted, still behind (no action): ARM -45%, NVDA -41%, INTC -41%, ALAB -40%, TER -38%, AVGO -34%, LRCX -33%, AMAT -32%, MCHP -30%
 
 ---
 Rules: alerts are 2% of the sleeve, max 10% per name, 40% in names per sleeve; re-alert after 63 trading days; orders under $500 skipped; laggards bought on margin and repaid monthly; loan limit 50% of holdings. Caps use SEC share counts refreshed quarterly. Not investment advice.
