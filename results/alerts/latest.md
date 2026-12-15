@@ -1,20 +1,24 @@
-# Plan alerts, Friday 2026-12-11
+# Plan alerts, Tuesday 2026-12-15
 
-## Today: no action
+## Today: 1 action(s)
 
-Nothing to trade.
+1. QQQ sleeve: buy 1 stock(s) (QCOM)
 
 ## Hedge
 
 The hedge instructions are in the e-mail only (this file and the run log are public).
 
-## QQQ sleeve: 0 new alert(s), 26 name(s) now >= 30% behind QQQ
+## QQQ sleeve: 1 new alert(s), 23 name(s) now >= 30% behind QQQ
 
-Already alerted, still behind (no action): SNDK -67%, INTU -60%, ARM -59%, NOW -58%, INTC -55%, ORCL -54%, WDC -53%, LRCX -52%, AMAT -51%, VRT -49%, STX -46%, KLAC -46%, MRVL -46%, ADBE -45%, NFLX -43%, DELL -43%, APP -41%, CRM -40%, LITE -40%, NVDA -39%, INFY -38%, DDOG -35%, HPE -32%, TSLA -32%, COHR -31%, MU -30%
+| buy | name | behind QQQ | market cap | amount | price |
+|---|---|---|---|---|---|
+| QCOM | QUALCOMM INC/DE | -31% | $155B | 2% of sleeve | 148.02 |
 
-## SMH sleeve: 0 new alert(s), 10 name(s) now >= 30% behind SMH
+Already alerted, still behind (no action): SNDK -67%, INTU -61%, ARM -57%, INTC -57%, NOW -53%, LRCX -53%, AMAT -53%, ORCL -49%, WDC -48%, VRT -48%, KLAC -48%, ADBE -47%, NFLX -46%, MRVL -44%, STX -43%, DELL -42%, APP -42%, NVDA -41%, CRM -41%, INFY -39%, LITE -37%, HPE -31%
 
-Already alerted, still behind (no action): ARM -45%, INTC -43%, NVDA -42%, ALAB -41%, TER -38%, LRCX -35%, AMAT -34%, MRVL -31%, UMC -31%, MCHP -30%
+## SMH sleeve: 0 new alert(s), 9 name(s) now >= 30% behind SMH
+
+Already alerted, still behind (no action): INTC -44%, NVDA -44%, ARM -42%, ALAB -37%, LRCX -36%, TER -36%, AMAT -36%, UMC -34%, MCHP -31%
 
 ---
 Rules: alerts are 2% of the sleeve, max 10% per name, 40% in names per sleeve; re-alert after 63 trading days; orders under $500 skipped; laggards bought on margin and repaid monthly; loan limit 50% of holdings. Caps use SEC share counts refreshed quarterly. Not investment advice.
