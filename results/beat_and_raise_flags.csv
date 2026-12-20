@@ -49,6 +49,7 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 1776909,2025Q3,1,0,False,1,0,0.1127,next-quarter guide implies faster y/y than reported,dollar guide,CURI
 1361658,2026Q2,1,0,False,1,0,0.1061,next-quarter guide implies faster y/y than reported,dollar guide,TNL
 2069785,2026Q3,3,0,False,1,0,0.1038,next-quarter guide implies faster y/y than reported,dollar guide,GLOO
+1070235,2026Q3,2,0,False,1,0,0.09966,next-quarter guide implies faster y/y than reported,dollar guide,BB
 1569345,2026Q3,6,0,False,1,0,0.09692,next-quarter guide implies faster y/y than reported,dollar guide,CXM
 1640147,2026Q3,2,0,False,1,0,0.09281,next-quarter guide implies faster y/y than reported,dollar guide,SNOW
 1591698,2025Q4,1,0,False,1,0,0.09222,next-quarter guide implies faster y/y than reported,dollar guide,PCTY
@@ -170,7 +171,6 @@ cik,latest_scored_q,scored_quarters,br_streak,two_consecutive,last_beat,last_rai
 1463101,2026Q3,4,0,False,0,0,-0.03827,next-quarter guide implies faster y/y than reported,dollar guide,ENPH
 1123360,2025Q3,1,0,False,0,1,-0.04177,next-quarter guide implies faster y/y than reported,growth guide converted to dollars,GPN
 1370946,2026Q3,3,0,False,0,1,-0.04269,next-quarter guide implies faster y/y than reported,dollar guide,OC
-1070235,2025Q3,1,0,False,0,0,-0.04706,next-quarter guide implies faster y/y than reported,dollar guide,BB
 1786842,2026Q1,1,0,False,0,0,-0.07161,next-quarter guide implies faster y/y than reported,dollar guide,VNT
 1159167,2024Q4,1,0,False,0,1,-0.08246,next-quarter guide implies faster y/y than reported,dollar guide,
 723125,2025Q1,1,0,False,0,1,-0.08489,next-quarter guide implies faster y/y than reported,dollar guide,MU
