@@ -1,4 +1,4 @@
-# Plan alerts, Thursday 2026-12-17
+# Plan alerts, Monday 2026-12-21
 
 ## Today: no action
 
@@ -8,13 +8,13 @@ Nothing to trade.
 
 The hedge instructions are in the e-mail only (this file and the run log are public).
 
-## QQQ sleeve: 0 new alert(s), 19 name(s) now >= 30% behind QQQ
+## QQQ sleeve: 0 new alert(s), 21 name(s) now >= 30% behind QQQ
 
-Already alerted, still behind (no action): SNDK -65%, INTU -62%, NOW -55%, INTC -54%, ARM -51%, AMAT -50%, LRCX -49%, ADBE -49%, NFLX -47%, ORCL -46%, VRT -46%, KLAC -45%, CRM -44%, WDC -44%, APP -43%, MRVL -38%, NVDA -37%, STX -36%, DELL -36%
+Already alerted, still behind (no action): SNDK -67%, INTU -62%, NOW -54%, INTC -54%, AMAT -52%, LRCX -52%, ARM -51%, ADBE -49%, KLAC -47%, CRM -47%, WDC -47%, ORCL -46%, NFLX -45%, VRT -45%, MRVL -40%, STX -39%, APP -39%, NVDA -36%, DELL -36%, LITE -32%, MU -31%
 
-## SMH sleeve: 0 new alert(s), 9 name(s) now >= 30% behind SMH
+## SMH sleeve: 0 new alert(s), 10 name(s) now >= 30% behind SMH
 
-Already alerted, still behind (no action): INTC -44%, NVDA -43%, ARM -39%, AMAT -37%, TER -36%, LRCX -35%, UMC -34%, MCHP -32%, ALAB -31%
+Already alerted, still behind (no action): INTC -44%, NVDA -42%, TER -38%, AMAT -38%, LRCX -38%, ARM -37%, UMC -36%, ALAB -35%, KLAC -31%, MCHP -30%
 
 ---
 Rules: alerts are 2% of the sleeve, max 10% per name, 40% in names per sleeve; re-alert after 63 trading days; orders under $500 skipped; laggards bought on margin and repaid monthly; loan limit 50% of holdings. Caps use SEC share counts refreshed quarterly. Not investment advice.
