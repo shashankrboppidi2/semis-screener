@@ -1,21 +1,21 @@
 {
- "finished_utc": "2026-12-20T16:32Z",
+ "finished_utc": "2026-12-23T18:15Z",
  "steps": {
   "tier1_frames": {
    "rc": 0,
-   "secs": 465
+   "secs": 448
   },
   "tier1_panel": {
    "rc": 0,
-   "secs": 15
+   "secs": 11
   },
   "tier1_sic": {
    "rc": 0,
-   "secs": 147
+   "secs": 115
   },
   "rpo_pull": {
    "rc": 0,
-   "secs": 13
+   "secs": 10
   },
   "tier1_screen": {
    "rc": 0,
@@ -23,15 +23,15 @@
   },
   "build_tier1_workbook": {
    "rc": 0,
-   "secs": 3
+   "secs": 2
   },
   "br_releases": {
    "rc": 0,
-   "secs": 590
+   "secs": 499
   },
   "br_extract": {
    "rc": 0,
-   "secs": 69
+   "secs": 61
   },
   "br_postpass": {
    "rc": 0,
@@ -43,11 +43,11 @@
   },
   "br_build": {
    "rc": 0,
-   "secs": 3
+   "secs": 2
   },
   "xbrl_ADI": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_ALAB": {
    "rc": 0,
@@ -75,7 +75,7 @@
   },
   "xbrl_AVGO": {
    "rc": 0,
-   "secs": 7
+   "secs": 5
   },
   "xbrl_CBRS": {
    "rc": 0,
@@ -83,7 +83,7 @@
   },
   "xbrl_CDNS": {
    "rc": 0,
-   "secs": 3
+   "secs": 2
   },
   "xbrl_CRDO": {
    "rc": 0,
@@ -91,15 +91,15 @@
   },
   "xbrl_ENTG": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_INTC": {
    "rc": 0,
-   "secs": 6
+   "secs": 5
   },
   "xbrl_KLAC": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_LRCX": {
    "rc": 0,
@@ -107,15 +107,15 @@
   },
   "xbrl_MCHP": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_MPWR": {
    "rc": 0,
-   "secs": 3
+   "secs": 2
   },
   "xbrl_MRVL": {
    "rc": 0,
-   "secs": 4
+   "secs": 3
   },
   "xbrl_MTSI": {
    "rc": 0,
@@ -123,7 +123,7 @@
   },
   "xbrl_MU": {
    "rc": 0,
-   "secs": 7
+   "secs": 5
   },
   "xbrl_NVDA": {
    "rc": 0,
@@ -155,7 +155,7 @@
   },
   "xbrl_SNPS": {
    "rc": 0,
-   "secs": 5
+   "secs": 4
   },
   "xbrl_STM": {
    "rc": 0,
@@ -171,7 +171,7 @@
   },
   "xbrl_TSEM": {
    "rc": 0,
-   "secs": 2
+   "secs": 1
   },
   "xbrl_TSM": {
    "rc": 0,
@@ -187,7 +187,7 @@
   },
   "accel_series": {
    "rc": 0,
-   "secs": 23
+   "secs": 19
   },
   "accel_rank": {
    "rc": 0,
